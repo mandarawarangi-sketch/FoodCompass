@@ -99,11 +99,11 @@ input,select{width:100%;border:1px solid var(--border);border-radius:9px;padding
 <body>
 <header class="nav"><div class="container nav-inner">
 <a class="logo" href="index.html"><span>🧭</span> FoodCompass</a>
-<nav class="navlinks"><a class="" href="index.html">Home</a><a class="active" href="products.php">Products</a><a href="preferences.php">Recommended</a><a class="" href="compare.html">Compare</a><a class="" href="lists.php">Lists</a><a href="customer-account.php" class="btn btn-primary">Sign in</a></nav>
+<nav class="navlinks"><a class="" href="index.html">Home</a><a class="active" href="products.php">Products</a><a href="preferences.php">Recommended</a><a class="" href="compare.html">Compare</a><a class="" href="lists.php">Lists</a><a href="dummy-shop.php">POS Store</a><a href="customer-account.php" class="btn btn-primary">Sign in</a></nav>
 </div></header>
 
 <main class="section"><div class="container">
-<?php if (isset($_GET['added']) && ($_SESSION['role'] ?? '') === 'customer'): ?><p class="notice" role="status">Product added to your list. <a href="lists.php">View my lists</a></p><?php endif; ?>
+<?php if (isset($_GET['added']) && ($_SESSION['role'] ?? '') === 'customer'): ?><p class="notice" role="status">Product added to your list. <a href="lists.php">View my lists</a><a href="dummy-shop.php">POS Store</a></p><?php endif; ?>
 <div class="section-head"><div><h2 style="margin-top:12px">Discover products</h2><p class="muted">Browse approved Product Owner details and label photos. Check the packaging if you need current allergy information.</p></div></div>
 <div class="searchbar"><input id="search" placeholder="Search approved products..." aria-label="Search approved products"></div>
 <div class="filters">
@@ -143,7 +143,7 @@ input,select{width:100%;border:1px solid var(--border);border-radius:9px;padding
                             <label>Quantity<input type="number" name="quantity" value="1" min="1" max="999" required></label>
                             <button class="btn btn-primary" type="submit">Add to list</button>
                         </form>
-                        <?php else: ?><p class="add-to-list"><a href="lists.php">Create a list to add this product</a></p><?php endif; ?>
+                        <?php else: ?><p class="add-to-list"><a href="lists.php">Create a list to add this product</a><a href="dummy-shop.php">POS Store</a></p><?php endif; ?>
                     <?php else: ?><p class="add-to-list"><a href="customer-account.php">Sign in to add to a list</a></p><?php endif; ?>
                 </div>
             </article>
